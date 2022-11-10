@@ -17,4 +17,4 @@ namespace YourProject
 
 This will make sure that your mod doesn't try to load without UI Tools installed and break things.
 
-And that's about it! Now you can start using its functionality. Use `using UITools;` at the top of any class file you want to use its functionality in.
+And that's about it! Now you can start using its functionality. Use `using UITools;` at the top of any class file you want to use it in.
