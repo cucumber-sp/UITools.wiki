@@ -5,7 +5,7 @@ Next, you will need to tell the mod loader that UI Tools is a dependency for you
 ```csharp
 using System.Collections.Generic;
 
-namespace YourProject 
+namespace foo 
 {
     public class Main : Mod
     {
