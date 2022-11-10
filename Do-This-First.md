@@ -1,6 +1,6 @@
 First off, you'll need to add `UITools.dll` as a reference in your project. We recommend placing it somewhere in your project folder.
 
-Next, you will need to tell the mod loader that UITools is a dependency for your mod. It has an override you can use to do this, and you should put this in your main class where you give it the rest of the information like mod name. Make sure you include the provided using.
+Next, you will need to tell the mod loader that UI Tools is a dependency for your mod. It has an override you can use to do this, and you should put this in your main class where you give it the rest of the information like mod name. Make sure you include the provided using.
 
 ```csharp
 using System.Collections.Generic;
