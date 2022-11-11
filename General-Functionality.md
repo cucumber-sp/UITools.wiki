@@ -126,3 +126,31 @@ public override void Load()
 ```
 
 And you're done! You can start using your config settings by calling `Config.settings.yourVar`.
+
+# Register Permanent Window Position Saving
+Users will probably want to have your mod's windowsAdding it with UI Tools is very easy, there are just a couple things you need to do in your code.
+
+```csharp
+class GUI
+{
+    // It is very important that you format the PositionKey like this. Not doing so may cause conflicts with other mods.
+    const string PositionKey = "YourMod.WindowName";
+    
+    public static void ShowGUI 
+    {
+        // You MUST disable the default position saving, this example window does it for you.
+        window = Builder.CreateWindow(windowHolder.transform, 0, yourWidth, yourHeight, yourX, yourY, true, false,
+            0.95f, "My Window Name");
+        
+        /*
+        This will register your window to have its position saved. You have to call it every time you
+        generate the window so it will be moved to the saved position.
+        */
+        window.RegisterPermanentSaving(PositionKey)
+    }
+}
+
+```
+
+Now your window's position will be saved between opening and closing the game.
+
