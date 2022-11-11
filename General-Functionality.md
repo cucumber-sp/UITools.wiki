@@ -154,3 +154,24 @@ class GUI
 
 Now your window's position will be saved between opening and closing the game.
 
+# Capture Window Drag-and-Drop Events
+
+You may want to run code whenever someone moves your window around. UI Tools lets you add a method to be run when your window is dragged and dropped. This is again, very simple to do.
+
+```csharp
+class GUI
+{
+    static void MyDragDropFunc() 
+    {
+        // Your Code Here
+    }
+
+    public static void Setup() 
+    {
+        // Generate your window first. Your window has to already exist to register the events.
+        ShowGUI();
+        
+        // Just pass the method you want to run. It will now run every time someone drops the window to a new location.
+        window.RegisterOnDropListener(MyDragDropFunc);
+    }
+}
