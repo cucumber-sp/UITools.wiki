@@ -5,4 +5,6 @@ Setting these up is identical to a normal mod GUI window, but instead of `Builde
 
 **__Number Inputs:__**
 Number inputs force any value entered into them to be a float, and they come with arrow buttons on either side to change the value by an amount you specify.
-`UIToolsBuilder.CreateNumberInput(parent, width, height, yourFloat, buttonSteps);`
+`
+UIToolsBuilder.CreateNumberInput(parent, width, height, yourFloat, buttonSteps);
+`
