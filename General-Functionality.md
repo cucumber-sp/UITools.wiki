@@ -128,7 +128,7 @@ public override void Load()
 And you're done! You can start using your config settings by calling `Config.settings.yourVar`.
 
 # Register Permanent Window Position Saving
-Users will probably want to have your mod's windowsAdding it with UI Tools is very easy, there are just a couple things you need to do in your code.
+Users will probably want to have your mod's windows placed where they are most convenient to them, and having it persist between opening and closing the game helps with this. Adding it with UI Tools is very easy, there are just a couple things you need to do in your code.
 
 ```csharp
 class GUI
