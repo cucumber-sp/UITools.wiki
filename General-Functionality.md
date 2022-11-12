@@ -51,22 +51,37 @@ namespace foo
             main.Initialize();
         }
 
-        public static void Save()
-        {
-            main.saveAction?.Invoke();
-        }
-
         protected override void RegisterOnVariableChange(Action onChange)
         {
-            saveAction = onChange;
+            /*
+            This tells it to save when the vars are changed. You need to do this for every var you want to save,
+            so every time a value changes it is immediately saved.
 
-            // This will make the game save the mod config when you close it.
-            Application.quitting += onChange;
+            Technically you can just tie this to some other event like the game closing, but that is bad practice.
+            */
+            myBool.OnChange += onChange;
+            myFloat.OnChange += onChange;
         }
     }
 }
 
 ```
+
+You may want to save other types of variables as well, to do this you'll need to make your own observable variable classes similar to `Float_Local` and `Bool_Local`. This is extremely easy to do though, and just requires you to create a class and specify what you want to store. The example below shows making an observable Vector2.
+
+```csharp
+public class Vector2_Local : Obs<Vector2>
+    {
+        protected override bool IsEqual(Vector2 a, Vector2 b)
+        {
+            return a == b;
+        }
+    }
+
+```
+
+You can now simply call it the same as the stock observable variables.
+
 
 Now that that's done, we can create your menu for changing the settings. You'll need to create another new class.
 
