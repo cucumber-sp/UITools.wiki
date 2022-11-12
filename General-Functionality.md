@@ -54,10 +54,11 @@ namespace foo
         protected override void RegisterOnVariableChange(Action onChange)
         {
             /*
-            This tells it to save when the vars are changed. You need to do this for every var you want to save,
-            so every time a value changes it is immediately saved.
+            This tells it to save when the vars are changed. You need to do this for every 
+            var you want to save, so every time a value changes it is immediately saved.
 
-            Technically you can just tie this to some other event like the game closing, but that is bad practice.
+            Technically you can just tie this to some other event like the game closing, but 
+            that is bad practice.
             */
             myBool.OnChange += onChange;
             myFloat.OnChange += onChange;
